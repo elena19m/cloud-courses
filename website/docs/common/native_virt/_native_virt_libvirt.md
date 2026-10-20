@@ -39,8 +39,7 @@ The `virt-install` tool can be used to start managing a virtual machine using
 libvirt:
 
 ```shell-session
-student@lab-virt-host:~/work$ sudo virt-install --connect qemu:///system --name VM1 --hvm --ram 512 --disk path=debian-11.qcow2 --network network=default --vnc --noautoconsole --import
-WARNING  No operating system detected, VM performance may suffer. Specify an OS with --os-variant for optimal results.
+student@lab-virt-host:~/work$ sudo virt-install --connect qemu:///system --name VM1 --hvm --ram 512 --disk path=debian-13.qcow2 --os-variant debian13 --network network=default --vnc --noautoconsole --import
 
 Starting install...
 Domain creation completed.
@@ -52,12 +51,12 @@ The parameters have the following meanings:
 the virtual machine for other commands;
   - `--hvm` - use hardware virtualization support;
   - `--ram 512` - amount of RAM;
-  - `--disk path=debian-11.qcow2` - disk image to attach;
+  - `--disk path=debian-13.qcow2` - disk image to attach;
   - `--network network=default` - use the default network bridge;
   - `--vnc` - export the console using VNC;
   - `--noautoconsole` - do not automatically attach to the console. This is
 useful when exporting the console using VNC to daemonize the virtual machine;
-  - `--import` - use the `debian-11.qcow2` disk image directly, and do not
+  - `--import` - use the `debian-13.qcow2` disk image directly, and do not
 attempt to install a system on it.
 
 After running the command mentioned above, a configuration file in the XML
@@ -145,6 +144,6 @@ and their configuration XML files are removed.
 
 ### Using libvirt as an unprivileged user
 
-Create a new user called `vmanager` and copy the `almalinux-8.qcow2` disk image to
+Create a new user called `vmanager` and copy the `almalinux-9.qcow2` disk image to
 their home directory. Make the required changes so you can run virtual machines
 as that user (the user cannot use `sudo` to run libvirt commands).
