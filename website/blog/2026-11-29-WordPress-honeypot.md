@@ -1,5 +1,5 @@
 ---
-title: Still here, still scanning: web bots never get a break
+title: "Still here, still scanning: web bots never get a break"
 description: "Same old, same old: bots keep crawling and scanning for vulnerabilities. But this time, the vulnerabilities are bigger and scarier."
 slug: wordpress-honeypots-findings
 tags: [SOCcare, security, threat intelligence sharing, WordPress, web honeypot]
