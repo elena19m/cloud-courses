@@ -7,7 +7,10 @@ tags: [SOCcare, security, threat intelligence sharing, WordPress, adware, obfusc
 hide_table_of_contents: false
 ---
 
-import SOCcareLogo from './assets/soccare.png';
+import SOCcareWordmark from './assets/soccare-wordmark.png';
+import SOCcarePartners from './assets/soccare-partners-strip.png';
+import EUCofunded from './assets/eu-cofunded.png';
+import ECCCLogo from './assets/eccc-logo.png';
 import OpenSearchDashboard from './assets/wordpress-xmrpc.png';
 
 Yup, that’s us. Probably you are wondering how we ended up with another WordPress instance to analyze (and another WordPress-related blog post). WordPress seems to be heaven for attackers: many plugins, many themes, many things that can be attacked.
@@ -162,11 +165,18 @@ they break your website next summer, we will be waiting here.
 
 ### SOCcare
 
-The SOCcare project is co-funded by the European Union, alongside our collaborators,
-NRD Cyber Security and RevelSI, and supported by the
-European Cybersecurity Competence Centre (ECCC) Centre (ECCC) under Grant Agreement No. 101145843.
-Views and opinions expressed are however those of the author(s) only and do not necessarily
-reflect those of the European Union or the European Cybersecurity Competence Centre.
-Neither the European Union nor the European Cybersecurity Competence Centre can be held responsible for them.
+The SOCcare project is carried out by POLITEHNICA University of Bucharest together with
+our collaborators NRD Cyber Security and RevelSI.
 
-<img src={SOCcareLogo} width="600"/>
+<div className="soccare-partners">
+  <img className="soccare-partners__wordmark" src={SOCcareWordmark} alt="SOCcare" />
+  <img className="soccare-partners__strip" src={SOCcarePartners} alt="NRD Cyber Security, POLITEHNICA University of Bucharest, Revel SI" />
+</div>
+
+<div className="eu-funding">
+  <div className="eu-funding__logos">
+    <img src={EUCofunded} height="84" alt="Funded by the European Union" />
+    <img src={ECCCLogo} height="84" alt="European Cybersecurity Competence Centre (ECCC)" />
+  </div>
+  <p>SOCcare is co-funded by the European Union and supported by the European Cybersecurity Competence Centre (ECCC) under Grant Agreement No. 101145843. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Cybersecurity Competence Centre. Neither the European Union nor the European Cybersecurity Competence Centre can be held responsible for them.</p>
+</div>
